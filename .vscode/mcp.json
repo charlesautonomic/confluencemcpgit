@@ -1,0 +1,37 @@
+{
+  "name": "Confluence MCP Server",
+  "description": "Model Context Protocol server for Confluence Wiki integration",
+  "server": {
+    "command": "node",
+    "args": ["build/index.js"],
+    "cwd": ".",
+    "env": {
+      "CONFLUENCE_BASE_URL": "https://ford.atlassian.net",
+      "CONFLUENCE_USERNAME": "cliang20@ford.com",
+      "CONFLUENCE_API_TOKEN": "YOUR_API_TOKEN_HERE",
+      "CONFLUENCE_CLOUD_INSTANCE": "true"
+    }
+  },
+  "capabilities": {
+    "tools": [
+      "confluence_search_pages",
+      "confluence_get_page",
+      "confluence_create_page",
+      "confluence_update_page",
+      "confluence_list_spaces",
+      "confluence_get_space_info",
+      "confluence_get_child_pages"
+    ],
+    "resources": [
+      "confluence://page/*",
+      "confluence://space/*/pages",
+      "confluence://search*",
+      "confluence://spaces"
+    ],
+    "prompts": [
+      "confluence_create_page_prompt",
+      "confluence_search_help",
+      "confluence_format_content"
+    ]
+  }
+}
