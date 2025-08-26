@@ -1,0 +1,13 @@
+ID,Evaluation_Summary,Rebuttal_Points,Suggested_Evidence_Filenames,Evidence_Link_Placeholder
+1,"交付时间不稳定 / 某些 US 未按时交付导致开发闲置","已创建/增强多项告警并完成 BA Story，产出可量化；若有单个 US 有延迟，应以具体提交/审批时间为准判断因果。","A1_CNCCDV2-4678.pdf; A2_CNCCDV2-4652.pdf; A3_CNCCDV2-6249.pdf; A_BA_5776.pdf; grooming_minutes_2025-02.pdf",REPLACE_WITH_LINK_A1_CNCCDV2-4678
+2,"需资深人员频繁指导 / 缺乏主动性","在多起事件中主动完成日志分析、影响评估并对接产品/FRSG，直至问题闭环（MCM 冲突、AUTH 超时、CCS 同步）。","A4_CNCCDV2-6182.pdf; A5_CNCCDV2-5800.pdf; A7_CNCCDV2-7408.pdf; D1_MCM_logs_analysis.pdf",REPLACE_WITH_LINK_A4_CNCCDV2-6182
+3,"事件分析中未考虑客户影响 / 未评估重试机制","已系统梳理调用方、统计请求量并评估客户影响；对超时问题做了7天统计并评估真实用户影响。","D2_AUTH_timeout_7days.pdf; mapping_CVAS_authstatus_callers.pdf; A5_CNCCDV2-5800.pdf",REPLACE_WITH_LINK_D2_AUTH_timeout_7days
+4,"沟通只贴日志，不给出结论或建议","在多起调查中提交了带结论与下一步建议的 summary（非仅贴日志）；个别回复格式可改进，但总体有结论性输出。","B2_2025-04_xAPI_timeout.pdf; D1_MCM_logs_analysis.pdf; email_summary_CNCCDV2-6182.pdf",REPLACE_WITH_LINK_B2_2025-04_xAPI_timeout
+5,"BA 编写的 US 导致 QA 理解偏差 / 后续提出硬编码方案违背设计","已完成多项 BA Story 并按流程交付；若出现 QA 理解偏差，应对照 US 原文/Review/QA 反馈判断责任。","A_BA_5765.pdf; A_BA_5769.pdf; A_BA_5768.pdf; qa_bug_report_XXXX.pdf; dev_request_hardcode_thread.pdf",REPLACE_WITH_LINK_A_BA_5765
+6,"在 VSDN 错误码 #315 的处理上缺乏主动确认/所有权","虽然有改进空间，但你已进行多项核查（与产品确认 3G/4G 差异、跟进缺陷）；这些行动应计入已做工作。","A_xxxx_CNCCDV2-315_handling.pdf; email_confirm_3G4G.pdf; test_case_debugging_log.pdf",REPLACE_WITH_LINK_A_xxxx_CNCCDV2-315_handling
+7,"未从同一 trace/VIN 抽样日志导致分析不充分（CVAS 超时）","后续补做了样本抽取与时间比对，并提交统计与结论；最终完成了数据驱动分析。","D2_AUTH_timeout_7days.pdf; trace_sample_analysis_vin12345.pdf; B2_2025-04_xAPI_timeout.pdf",REPLACE_WITH_LINK_trace_sample_analysis_vin12345
+8,"沟通效率低，回答直接贴日志片段而非结论性分析（示例：7 月）","个别回复格式需改进，但总体有大量带结论的书面汇报；不能以个例判全局。","email_threads_showing_summary.pdf; log_clip_reply_example_2025-07.pdf",REPLACE_WITH_LINK_email_threads_showing_summary
+9,"产出或影响力不足（隐含）","创建 5 个新告警、增强 6 个告警、开发/优化 9 个仪表盘；处理 47 个问题；支持 TMC 22 个工单，这些为可核验的量化产出。","F1_alerts_summary.pdf; F2_dashboard_list.pdf; F3_issue_log_47.pdf; F4_TMC_tickets_22.pdf",REPLACE_WITH_LINK_F1_alerts_summary
+10,"在迁移/变更中表现被解读为被动","主动跟踪 CVAS/VSDN/WIG 的迁移并参与测试与风险提示（例如 CVAS ACA 迁移的提醒）。","B3_CVAS_ACA_migration_reminder.pdf; migration_test_logs_CVAS_VSDN_WIG.pdf; meeting_notes_migration_2025-07.pdf",REPLACE_WITH_LINK_B3_CVAS_ACA_migration_reminder
+11,"对 QA 报告的缺陷处理方式（如要求开发硬编码）体现判断失误","如有此沟通，请提供对话上下文（为何提出临时方案、是否为应急、是否征得开发同意），单句无法反映背景。","dev_conversation_hardcode_request.pdf; qa_bug_report_and_repro_steps.pdf; postmortem_discussion_notes.pdf",REPLACE_WITH_LINK_dev_conversation_hardcode_request
+12,"评价结论总体偏向负面，未逐条列证据","请求 HR 列出用于判断的具体事件与证据清单，便于逐条对照并提交证据。","this_appeal_pack_index.pdf; evidence_manifest.xlsx",REPLACE_WITH_LINK_this_appeal_pack_index

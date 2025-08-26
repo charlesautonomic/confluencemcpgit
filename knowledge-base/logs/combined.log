@@ -1,0 +1,270 @@
+{"level":"info","message":"Knowledge base loaded successfully","timestamp":"2025-08-26T07:07:40.468Z"}
+{"level":"info","message":"Ford Authorization Q&A System running on port 3000","timestamp":"2025-08-26T07:07:40.472Z"}
+{"level":"info","message":"Knowledge base loaded successfully","timestamp":"2025-08-26T07:10:24.512Z"}
+{"level":"info","message":"Ford Authorization Q&A System running on port 3000","timestamp":"2025-08-26T07:10:24.515Z"}
+{"level":"info","message":"Knowledge base loaded successfully","timestamp":"2025-08-26T07:12:16.051Z"}
+{"level":"info","message":"Ford Authorization Q&A System running on port 3000","timestamp":"2025-08-26T07:12:16.055Z"}
+{"level":"info","message":"Knowledge base loaded successfully","timestamp":"2025-08-26T07:13:32.828Z"}
+{"level":"info","message":"Ford Authorization Q&A System running on port 3000","timestamp":"2025-08-26T07:13:32.832Z"}
+{"level":"info","message":"Knowledge base loaded successfully","timestamp":"2025-08-26T07:16:22.680Z"}
+{"level":"info","message":"Ford Authorization Q&A System running on port 3000","timestamp":"2025-08-26T07:16:22.683Z"}
+{"level":"info","message":"Knowledge base loaded successfully","timestamp":"2025-08-26T07:17:13.533Z"}
+{"level":"info","message":"Ford Authorization Q&A System running on port 3000","timestamp":"2025-08-26T07:17:13.537Z"}
+{"ip":"::1","level":"info","message":"GET /","timestamp":"2025-08-26T07:17:22.909Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Code/1.103.2 Chrome/138.0.7204.100 Electron/37.2.3 Safari/537.36"}
+{"ip":"::1","level":"info","message":"GET /","timestamp":"2025-08-26T07:17:31.830Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"}
+{"ip":"::1","level":"info","message":"GET /.well-known/appspecific/com.chrome.devtools.json","timestamp":"2025-08-26T07:17:31.846Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"}
+{"level":"info","message":"Knowledge base loaded successfully","timestamp":"2025-08-26T07:19:49.926Z"}
+{"level":"info","message":"Ford Authorization Q&A System running on port 3000","timestamp":"2025-08-26T07:19:49.930Z"}
+{"ip":"::1","level":"info","message":"GET /","timestamp":"2025-08-26T07:19:59.715Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Code/1.103.2 Chrome/138.0.7204.100 Electron/37.2.3 Safari/537.36"}
+{"ip":"::1","level":"info","message":"GET /","timestamp":"2025-08-26T07:20:03.888Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"}
+{"ip":"::1","level":"info","message":"GET /.well-known/appspecific/com.chrome.devtools.json","timestamp":"2025-08-26T07:20:03.909Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"}
+{"body":{"context":"","question":"第二授权过程中显示有另外的auth正在进行中，可能原因是什么？"},"ip":"::1","level":"info","message":"POST /ask","timestamp":"2025-08-26T07:20:12.371Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"}
+{"level":"info","message":"Question answered: 第二授权过程中显示有另外的auth正在进行中，可能原因是什么？","timestamp":"2025-08-26T07:20:12.386Z"}
+{"body":{"context":"","question":"APP显示车辆互联功能信息加载失败是什么原因？"},"ip":"::1","level":"info","message":"POST /ask","timestamp":"2025-08-26T07:20:21.782Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"}
+{"level":"info","message":"Question answered: APP显示车辆互联功能信息加载失败是什么原因？","timestamp":"2025-08-26T07:20:21.790Z"}
+{"body":{"context":"","question":"第二用户授权的完整流程是什么？"},"ip":"::1","level":"info","message":"POST /ask","timestamp":"2025-08-26T07:20:28.654Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"}
+{"level":"info","message":"Question answered: 第二用户授权的完整流程是什么？","timestamp":"2025-08-26T07:20:28.656Z"}
+{"body":{"context":"","question":"Authorization Monitor有哪些关键警报系统？"},"ip":"::1","level":"info","message":"POST /ask","timestamp":"2025-08-26T07:30:51.845Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"}
+{"level":"info","message":"Question answered: Authorization Monitor有哪些关键警报系统？","timestamp":"2025-08-26T07:30:51.850Z"}
+{"level":"info","message":"Knowledge base loaded successfully","timestamp":"2025-08-26T07:32:49.300Z"}
+{"level":"info","message":"Ford Authorization Q&A System running on port 3000","timestamp":"2025-08-26T07:32:49.304Z"}
+{"body":{"context":"","question":"Authorization Monitor有哪些关键警报系统？"},"ip":"::1","level":"info","message":"POST /ask","timestamp":"2025-08-26T07:33:07.815Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"}
+{"level":"info","message":"Question answered: Authorization Monitor有哪些关键警报系统？","timestamp":"2025-08-26T07:33:07.834Z"}
+{"ip":"::1","level":"info","message":"GET /","timestamp":"2025-08-26T07:33:09.862Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"}
+{"body":{"context":"","question":"Authorization Monitor有哪些关键警报系统？"},"ip":"::1","level":"info","message":"POST /ask","timestamp":"2025-08-26T07:33:13.899Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"}
+{"level":"info","message":"Cache hit for question: Authorization Monitor有哪些关键警报系统？","timestamp":"2025-08-26T07:33:13.899Z"}
+{"level":"info","message":"Knowledge base loaded successfully","timestamp":"2025-08-26T07:34:18.839Z"}
+{"level":"info","message":"Ford Authorization Q&A System running on port 3000","timestamp":"2025-08-26T07:34:18.843Z"}
+{"ip":"::1","level":"info","message":"GET /","timestamp":"2025-08-26T07:34:24.403Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"}
+{"ip":"::1","level":"info","message":"GET /.well-known/appspecific/com.chrome.devtools.json","timestamp":"2025-08-26T07:34:26.945Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"}
+{"body":{"context":"","question":"Authorization Monitor有哪些关键警报系统？"},"ip":"::1","level":"info","message":"POST /ask","timestamp":"2025-08-26T07:34:35.187Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"}
+{"level":"info","message":"Question answered: Authorization Monitor有哪些关键警报系统？","timestamp":"2025-08-26T07:34:35.221Z"}
+{"body":{"context":"","question":"Authorization Monitor的链接？"},"ip":"::1","level":"info","message":"POST /ask","timestamp":"2025-08-26T07:34:59.255Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"}
+{"level":"info","message":"Question answered: Authorization Monitor的链接？","timestamp":"2025-08-26T07:34:59.268Z"}
+{"level":"info","message":"Knowledge base loaded successfully","timestamp":"2025-08-26T07:36:46.837Z"}
+{"level":"info","message":"Ford Authorization Q&A System running on port 3000","timestamp":"2025-08-26T07:36:46.841Z"}
+{"ip":"::1","level":"info","message":"GET /","timestamp":"2025-08-26T07:36:56.664Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Code/1.103.2 Chrome/138.0.7204.100 Electron/37.2.3 Safari/537.36"}
+{"ip":"::1","level":"info","message":"GET /","timestamp":"2025-08-26T07:37:00.205Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"}
+{"ip":"::1","level":"info","message":"GET /.well-known/appspecific/com.chrome.devtools.json","timestamp":"2025-08-26T07:37:00.229Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"}
+{"body":{"context":"","question":"Authorization Monitor的链接？"},"ip":"::1","level":"info","message":"POST /ask","timestamp":"2025-08-26T07:37:03.500Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"}
+{"level":"info","message":"Question answered: Authorization Monitor的链接？","timestamp":"2025-08-26T07:37:03.509Z"}
+{"level":"info","message":"Knowledge base loaded successfully","timestamp":"2025-08-26T07:39:07.450Z"}
+{"level":"info","message":"Ford Authorization Q&A System running on port 3000","timestamp":"2025-08-26T07:39:07.453Z"}
+{"ip":"::1","level":"info","message":"GET /","timestamp":"2025-08-26T07:39:16.341Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Code/1.103.2 Chrome/138.0.7204.100 Electron/37.2.3 Safari/537.36"}
+{"ip":"::1","level":"info","message":"GET /","timestamp":"2025-08-26T07:39:22.196Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"}
+{"ip":"::1","level":"info","message":"GET /.well-known/appspecific/com.chrome.devtools.json","timestamp":"2025-08-26T07:39:22.225Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"}
+{"body":{"context":"","question":"Authorization Monitor的链接？"},"ip":"::1","level":"info","message":"POST /ask","timestamp":"2025-08-26T07:39:29.119Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"}
+{"level":"info","message":"Question answered: Authorization Monitor的链接？","timestamp":"2025-08-26T07:39:29.128Z"}
+{"ip":"::1","level":"info","message":"GET /","timestamp":"2025-08-26T07:40:51.139Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Code/1.103.2 Chrome/138.0.7204.100 Electron/37.2.3 Safari/537.36"}
+{"body":{"context":"","question":"Authorization Monitor的链接？"},"ip":"::1","level":"info","message":"POST /ask","timestamp":"2025-08-26T07:40:55.567Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"}
+{"level":"info","message":"Cache hit for question: Authorization Monitor的链接？","timestamp":"2025-08-26T07:40:55.568Z"}
+{"ip":"::1","level":"info","message":"GET /","timestamp":"2025-08-26T07:40:59.589Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"}
+{"ip":"::1","level":"info","message":"GET /.well-known/appspecific/com.chrome.devtools.json","timestamp":"2025-08-26T07:40:59.601Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"}
+{"body":{"context":"","question":"Authorization Monitor的链接？"},"ip":"::1","level":"info","message":"POST /ask","timestamp":"2025-08-26T07:41:05.302Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"}
+{"level":"info","message":"Cache hit for question: Authorization Monitor的链接？","timestamp":"2025-08-26T07:41:05.303Z"}
+{"ip":"::1","level":"info","message":"GET /","timestamp":"2025-08-26T07:42:07.729Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Code/1.103.2 Chrome/138.0.7204.100 Electron/37.2.3 Safari/537.36"}
+{"ip":"::1","level":"info","message":"GET /","timestamp":"2025-08-26T07:42:35.928Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"}
+{"ip":"::1","level":"info","message":"GET /.well-known/appspecific/com.chrome.devtools.json","timestamp":"2025-08-26T07:42:35.943Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"}
+{"body":{"context":"","question":"Authorization Monitor的链接？"},"ip":"::1","level":"info","message":"POST /ask","timestamp":"2025-08-26T07:42:39.510Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"}
+{"level":"info","message":"Cache hit for question: Authorization Monitor的链接？","timestamp":"2025-08-26T07:42:39.511Z"}
+{"body":{"context":"","question":"第一用户授权的完整流程是什么？"},"ip":"::1","level":"info","message":"POST /ask","timestamp":"2025-08-26T07:42:57.875Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"}
+{"level":"info","message":"Question answered: 第一用户授权的完整流程是什么？","timestamp":"2025-08-26T07:42:57.883Z"}
+{"level":"info","message":"Knowledge base loaded successfully","timestamp":"2025-08-26T07:45:23.785Z"}
+{"level":"info","message":"Ford Authorization Q&A System running on port 3000","timestamp":"2025-08-26T07:45:23.789Z"}
+{"ip":"::1","level":"info","message":"GET /","timestamp":"2025-08-26T07:45:34.517Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Code/1.103.2 Chrome/138.0.7204.100 Electron/37.2.3 Safari/537.36"}
+{"ip":"::1","level":"info","message":"GET /","timestamp":"2025-08-26T07:46:19.998Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"}
+{"ip":"::1","level":"info","message":"GET /.well-known/appspecific/com.chrome.devtools.json","timestamp":"2025-08-26T07:46:20.016Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"}
+{"body":{"context":"","question":"第一用户授权的完整流程是什么？"},"ip":"::1","level":"info","message":"POST /ask","timestamp":"2025-08-26T07:46:23.368Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"}
+{"level":"info","message":"Question answered: 第一用户授权的完整流程是什么？","timestamp":"2025-08-26T07:46:23.377Z"}
+{"level":"info","message":"Knowledge base loaded successfully","timestamp":"2025-08-26T07:48:37.319Z"}
+{"level":"info","message":"Ford Authorization Q&A System running on port 3000","timestamp":"2025-08-26T07:48:37.323Z"}
+{"ip":"::1","level":"info","message":"GET /","timestamp":"2025-08-26T07:48:45.864Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Code/1.103.2 Chrome/138.0.7204.100 Electron/37.2.3 Safari/537.36"}
+{"body":{"context":"","question":"第一用户授权的完整流程是什么？"},"ip":"::1","level":"info","message":"POST /ask","timestamp":"2025-08-26T07:49:01.076Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"}
+{"level":"info","message":"Question answered: 第一用户授权的完整流程是什么？","timestamp":"2025-08-26T07:49:01.086Z"}
+{"level":"info","message":"Knowledge base loaded successfully","timestamp":"2025-08-26T07:51:42.838Z"}
+{"level":"info","message":"Ford Authorization Q&A System running on port 3000","timestamp":"2025-08-26T07:51:42.842Z"}
+{"body":{"context":"","question":"如何使用Triage Portal排查授权问题？"},"ip":"::1","level":"info","message":"POST /ask","timestamp":"2025-08-26T07:51:54.225Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"}
+{"level":"info","message":"Question answered: 如何使用Triage Portal排查授权问题？","timestamp":"2025-08-26T07:51:54.241Z"}
+{"ip":"::1","level":"info","message":"GET /","timestamp":"2025-08-26T07:51:56.284Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Code/1.103.2 Chrome/138.0.7204.100 Electron/37.2.3 Safari/537.36"}
+{"body":{"context":"","question":"APP缓存机制是如何工作的？"},"ip":"::1","level":"info","message":"POST /ask","timestamp":"2025-08-26T07:52:24.529Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"}
+{"level":"info","message":"Question answered: APP缓存机制是如何工作的？","timestamp":"2025-08-26T07:52:24.539Z"}
+{"body":{"context":"","question":"APP显示车辆互联功能信息加载失败是什么原因？"},"ip":"::1","level":"info","message":"POST /ask","timestamp":"2025-08-26T07:53:05.870Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"}
+{"level":"info","message":"Question answered: APP显示车辆互联功能信息加载失败是什么原因？","timestamp":"2025-08-26T07:53:05.878Z"}
+{"level":"info","message":"Knowledge base loaded successfully","timestamp":"2025-08-26T07:54:11.021Z"}
+{"level":"info","message":"Ford Authorization Q&A System running on port 3000","timestamp":"2025-08-26T07:54:11.025Z"}
+{"level":"info","message":"Knowledge base loaded successfully","timestamp":"2025-08-26T07:55:13.091Z"}
+{"level":"info","message":"Ford Authorization Q&A System running on port 3000","timestamp":"2025-08-26T07:55:13.095Z"}
+{"body":{"context":"","question":"VSDN是什么？"},"ip":"::1","level":"info","message":"POST /ask","timestamp":"2025-08-26T07:55:44.356Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"}
+{"level":"info","message":"Question answered: VSDN是什么？","timestamp":"2025-08-26T07:55:44.360Z"}
+{"ip":"::1","level":"info","message":"GET /","timestamp":"2025-08-26T07:56:05.244Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Code/1.103.2 Chrome/138.0.7204.100 Electron/37.2.3 Safari/537.36"}
+{"ip":"::1","level":"info","message":"GET /","timestamp":"2025-08-26T07:56:25.810Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"}
+{"ip":"::1","level":"info","message":"GET /.well-known/appspecific/com.chrome.devtools.json","timestamp":"2025-08-26T07:56:25.828Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"}
+{"body":{"context":"","question":"VSDN是什么？"},"ip":"::1","level":"info","message":"POST /ask","timestamp":"2025-08-26T07:56:28.476Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"}
+{"level":"info","message":"Cache hit for question: VSDN是什么？","timestamp":"2025-08-26T07:56:28.478Z"}
+{"level":"info","message":"Knowledge base loaded successfully","timestamp":"2025-08-26T07:58:15.749Z"}
+{"level":"info","message":"Ford Authorization Q&A System running on port 3000","timestamp":"2025-08-26T07:58:15.753Z"}
+{"ip":"::1","level":"info","message":"GET /","timestamp":"2025-08-26T07:58:25.466Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"}
+{"ip":"::1","level":"info","message":"GET /.well-known/appspecific/com.chrome.devtools.json","timestamp":"2025-08-26T07:58:25.478Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"}
+{"body":{"context":"","question":"VSDN是什么"},"ip":"::1","level":"info","message":"POST /ask","timestamp":"2025-08-26T07:58:38.696Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"}
+{"level":"info","message":"Question answered: VSDN是什么","timestamp":"2025-08-26T07:58:38.711Z"}
+{"level":"info","message":"Knowledge base loaded successfully","timestamp":"2025-08-26T08:01:28.487Z"}
+{"level":"info","message":"Ford Authorization Q&A System running on port 3000","timestamp":"2025-08-26T08:01:28.491Z"}
+{"level":"info","message":"Knowledge base loaded successfully","timestamp":"2025-08-26T08:02:21.061Z"}
+{"level":"info","message":"Ford Authorization Q&A System running on port 3000","timestamp":"2025-08-26T08:02:21.065Z"}
+{"ip":"::1","level":"info","message":"GET /","timestamp":"2025-08-26T08:02:25.788Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"}
+{"ip":"::1","level":"info","message":"GET /.well-known/appspecific/com.chrome.devtools.json","timestamp":"2025-08-26T08:02:25.822Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"}
+{"body":{"context":"","question":"VSDN是什么"},"ip":"::1","level":"info","message":"POST /ask","timestamp":"2025-08-26T08:02:28.506Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"}
+{"level":"info","message":"Question answered: VSDN是什么","timestamp":"2025-08-26T08:02:28.516Z"}
+{"body":{"context":"","question":"APP显示车辆互联功能信息加载失败是什么原因？"},"ip":"::1","level":"info","message":"POST /ask","timestamp":"2025-08-26T08:02:41.064Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"}
+{"level":"info","message":"Question answered: APP显示车辆互联功能信息加载失败是什么原因？","timestamp":"2025-08-26T08:02:41.079Z"}
+{"body":{"context":"","question":"第二用户授权的完整流程是什么？"},"ip":"::1","level":"info","message":"POST /ask","timestamp":"2025-08-26T08:02:46.631Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"}
+{"level":"info","message":"Question answered: 第二用户授权的完整流程是什么？","timestamp":"2025-08-26T08:02:46.639Z"}
+{"body":{"context":"","question":"MCM的作用？"},"ip":"::1","level":"info","message":"POST /ask","timestamp":"2025-08-26T08:03:19.758Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"}
+{"level":"info","message":"Question answered: MCM的作用？","timestamp":"2025-08-26T08:03:19.762Z"}
+{"level":"info","message":"Knowledge base loaded successfully","timestamp":"2025-08-26T08:05:42.081Z"}
+{"level":"info","message":"Ford Authorization Q&A System running on port 3000","timestamp":"2025-08-26T08:05:42.085Z"}
+{"ip":"::1","level":"info","message":"GET /","timestamp":"2025-08-26T08:05:45.465Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"}
+{"ip":"::1","level":"info","message":"GET /.well-known/appspecific/com.chrome.devtools.json","timestamp":"2025-08-26T08:05:45.481Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"}
+{"body":{"context":"","question":"MCM的作用？"},"ip":"::1","level":"info","message":"POST /ask","timestamp":"2025-08-26T08:05:49.329Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"}
+{"level":"info","message":"Question answered: MCM的作用？","timestamp":"2025-08-26T08:05:49.344Z"}
+{"level":"info","message":"Knowledge base loaded successfully","timestamp":"2025-08-26T08:07:20.847Z"}
+{"level":"info","message":"Ford Authorization Q&A System running on port 3000","timestamp":"2025-08-26T08:07:20.851Z"}
+{"ip":"::1","level":"info","message":"GET /","timestamp":"2025-08-26T08:07:30.285Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"}
+{"ip":"::1","level":"info","message":"GET /.well-known/appspecific/com.chrome.devtools.json","timestamp":"2025-08-26T08:07:30.296Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"}
+{"body":{"context":"","question":"MCM的作用？"},"ip":"::1","level":"info","message":"POST /ask","timestamp":"2025-08-26T08:07:33.885Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"}
+{"level":"info","message":"Question answered: MCM的作用？","timestamp":"2025-08-26T08:07:33.899Z"}
+{"level":"info","message":"Knowledge base loaded successfully","timestamp":"2025-08-26T08:10:14.771Z"}
+{"level":"info","message":"Ford Authorization Q&A System running on port 3000","timestamp":"2025-08-26T08:10:14.775Z"}
+{"ip":"::1","level":"info","message":"GET /","timestamp":"2025-08-26T08:10:35.324Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"}
+{"ip":"::1","level":"info","message":"GET /.well-known/appspecific/com.chrome.devtools.json","timestamp":"2025-08-26T08:10:35.343Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"}
+{"body":{"context":"","question":"MCM的作用？"},"ip":"::1","level":"info","message":"POST /ask","timestamp":"2025-08-26T08:10:38.507Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"}
+{"level":"info","message":"Question answered: MCM的作用？","timestamp":"2025-08-26T08:10:38.509Z"}
+{"body":{"context":"","question":"APP显示车辆互联功能信息加载失败是什么原因？"},"ip":"::1","level":"info","message":"POST /ask","timestamp":"2025-08-26T08:10:50.207Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"}
+{"level":"info","message":"Question answered: APP显示车辆互联功能信息加载失败是什么原因？","timestamp":"2025-08-26T08:10:50.251Z"}
+{"body":{"context":"","question":"APP显示车辆互联功能信息加载失败是什么原因？"},"ip":"::1","level":"info","message":"POST /ask","timestamp":"2025-08-26T08:11:05.695Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"}
+{"level":"info","message":"Cache hit for question: APP显示车辆互联功能信息加载失败是什么原因？","timestamp":"2025-08-26T08:11:05.697Z"}
+{"body":{"context":"","question":"APP缓存机制是如何工作的？"},"ip":"::1","level":"info","message":"POST /ask","timestamp":"2025-08-26T08:11:53.914Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"}
+{"level":"info","message":"Question answered: APP缓存机制是如何工作的？","timestamp":"2025-08-26T08:11:53.923Z"}
+{"ip":"::1","level":"info","message":"GET /","timestamp":"2025-08-26T08:14:21.897Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Code/1.103.2 Chrome/138.0.7204.100 Electron/37.2.3 Safari/537.36"}
+{"ip":"::1","level":"info","message":"GET /","timestamp":"2025-08-26T08:14:33.057Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"}
+{"ip":"::1","level":"info","message":"GET /.well-known/appspecific/com.chrome.devtools.json","timestamp":"2025-08-26T08:14:33.080Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"}
+{"body":{"context":"","question":"第二授权过程中显示有另外的auth正在进行中，可能原因是什么？"},"ip":"::1","level":"info","message":"POST /ask","timestamp":"2025-08-26T08:14:44.384Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"}
+{"level":"info","message":"Question answered: 第二授权过程中显示有另外的auth正在进行中，可能原因是什么？","timestamp":"2025-08-26T08:14:44.398Z"}
+{"body":{"context":"","question":"第二用户授权的完整流程是什么？"},"ip":"::1","level":"info","message":"POST /ask","timestamp":"2025-08-26T08:14:49.480Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"}
+{"level":"info","message":"Question answered: 第二用户授权的完整流程是什么？","timestamp":"2025-08-26T08:14:49.493Z"}
+{"body":{"context":"","question":"第一用户授权流程详解？"},"ip":"::1","level":"info","message":"POST /ask","timestamp":"2025-08-26T08:14:59.094Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"}
+{"level":"info","message":"Question answered: 第一用户授权流程详解？","timestamp":"2025-08-26T08:14:59.102Z"}
+{"body":{"context":"","question":"第二用户授权的完整流程是什么？"},"ip":"::1","level":"info","message":"POST /ask","timestamp":"2025-08-26T08:15:09.171Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"}
+{"level":"info","message":"Cache hit for question: 第二用户授权的完整流程是什么？","timestamp":"2025-08-26T08:15:09.171Z"}
+{"ip":"::1","level":"info","message":"GET /","timestamp":"2025-08-26T08:16:13.822Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"}
+{"ip":"::1","level":"info","message":"GET /.well-known/appspecific/com.chrome.devtools.json","timestamp":"2025-08-26T08:16:13.889Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"}
+{"body":{"context":"","question":"第二用户授权的完整流程是什么？"},"ip":"::1","level":"info","message":"POST /ask","timestamp":"2025-08-26T08:16:17.410Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"}
+{"level":"info","message":"Cache hit for question: 第二用户授权的完整流程是什么？","timestamp":"2025-08-26T08:16:17.410Z"}
+{"level":"info","message":"Knowledge base loaded successfully","timestamp":"2025-08-26T08:17:16.633Z"}
+{"level":"info","message":"Ford Authorization Q&A System running on port 3000","timestamp":"2025-08-26T08:17:16.637Z"}
+{"ip":"::1","level":"info","message":"GET /","timestamp":"2025-08-26T08:17:22.573Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"}
+{"ip":"::1","level":"info","message":"GET /.well-known/appspecific/com.chrome.devtools.json","timestamp":"2025-08-26T08:17:22.587Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"}
+{"body":{"context":"","question":"第二用户授权的完整流程是什么？"},"ip":"::1","level":"info","message":"POST /ask","timestamp":"2025-08-26T08:17:26.557Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"}
+{"level":"info","message":"Question answered: 第二用户授权的完整流程是什么？","timestamp":"2025-08-26T08:17:26.579Z"}
+{"body":{"context":"","question":"第一用户授权流程详解？"},"ip":"::1","level":"info","message":"POST /ask","timestamp":"2025-08-26T08:17:31.106Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"}
+{"level":"info","message":"Question answered: 第一用户授权流程详解？","timestamp":"2025-08-26T08:17:31.112Z"}
+{"body":{"context":"","question":"VSDN是什么？"},"ip":"::1","level":"info","message":"POST /ask","timestamp":"2025-08-26T08:17:42.480Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"}
+{"level":"info","message":"Question answered: VSDN是什么？","timestamp":"2025-08-26T08:17:42.481Z"}
+{"body":{"context":"","question":"MCM的作用？"},"ip":"::1","level":"info","message":"POST /ask","timestamp":"2025-08-26T08:17:46.407Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"}
+{"level":"info","message":"Question answered: MCM的作用？","timestamp":"2025-08-26T08:17:46.408Z"}
+{"body":{"context":"","question":"XAPI是什么？"},"ip":"::1","level":"info","message":"POST /ask","timestamp":"2025-08-26T08:17:49.261Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"}
+{"level":"info","message":"Question answered: XAPI是什么？","timestamp":"2025-08-26T08:17:49.262Z"}
+{"body":{"context":"","question":"CVAS的作用？"},"ip":"::1","level":"info","message":"POST /ask","timestamp":"2025-08-26T08:17:54.856Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"}
+{"level":"info","message":"Question answered: CVAS的作用？","timestamp":"2025-08-26T08:17:54.857Z"}
+{"body":{"context":"","question":"TIMA是什么？"},"ip":"::1","level":"info","message":"POST /ask","timestamp":"2025-08-26T08:18:01.027Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"}
+{"level":"info","message":"Question answered: TIMA是什么？","timestamp":"2025-08-26T08:18:01.028Z"}
+{"body":{"context":"","question":"APP显示车辆互联功能信息加载失败是什么原因？"},"ip":"::1","level":"info","message":"POST /ask","timestamp":"2025-08-26T08:18:06.527Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"}
+{"level":"info","message":"Question answered: APP显示车辆互联功能信息加载失败是什么原因？","timestamp":"2025-08-26T08:18:06.538Z"}
+{"body":{"context":"","question":"APP缓存机制是如何工作的？"},"ip":"::1","level":"info","message":"POST /ask","timestamp":"2025-08-26T08:18:10.369Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"}
+{"level":"info","message":"Question answered: APP缓存机制是如何工作的？","timestamp":"2025-08-26T08:18:10.374Z"}
+{"body":{"context":"","question":"Authorization Monitor有哪些关键警报系统？"},"ip":"::1","level":"info","message":"POST /ask","timestamp":"2025-08-26T08:18:14.302Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"}
+{"level":"info","message":"Question answered: Authorization Monitor有哪些关键警报系统？","timestamp":"2025-08-26T08:18:14.322Z"}
+{"body":{"context":"","question":"如何使用Triage Portal排查授权问题？"},"ip":"::1","level":"info","message":"POST /ask","timestamp":"2025-08-26T08:18:18.949Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"}
+{"level":"info","message":"Question answered: 如何使用Triage Portal排查授权问题？","timestamp":"2025-08-26T08:18:18.966Z"}
+{"ip":"::1","level":"info","message":"GET /","timestamp":"2025-08-26T08:20:03.921Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"}
+{"level":"info","message":"Knowledge base loaded successfully","timestamp":"2025-08-26T08:20:50.984Z"}
+{"level":"info","message":"Ford Authorization Q&A System running on port 3000","timestamp":"2025-08-26T08:20:50.988Z"}
+{"ip":"::1","level":"info","message":"GET /","timestamp":"2025-08-26T08:21:04.195Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"}
+{"ip":"::1","level":"info","message":"GET /","timestamp":"2025-08-26T08:21:05.184Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"}
+{"ip":"::1","level":"info","message":"GET /","timestamp":"2025-08-26T08:21:06.839Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"}
+{"ip":"::1","level":"info","message":"GET /","timestamp":"2025-08-26T08:21:07.727Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"}
+{"ip":"::1","level":"info","message":"GET /","timestamp":"2025-08-26T08:21:11.865Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"}
+{"ip":"::1","level":"info","message":"GET /","timestamp":"2025-08-26T08:21:54.633Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"}
+{"ip":"::1","level":"info","message":"GET /","timestamp":"2025-08-26T08:21:56.134Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"}
+{"body":{"context":"","question":"第二用户授权的完整流程是什么？"},"ip":"::1","level":"info","message":"POST /ask","timestamp":"2025-08-26T08:21:58.148Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"}
+{"level":"info","message":"Question answered: 第二用户授权的完整流程是什么？","timestamp":"2025-08-26T08:21:58.170Z"}
+{"body":{"context":"","question":"APP缓存机制是如何工作的？"},"ip":"::1","level":"info","message":"POST /ask","timestamp":"2025-08-26T08:22:04.985Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"}
+{"level":"info","message":"Question answered: APP缓存机制是如何工作的？","timestamp":"2025-08-26T08:22:04.993Z"}
+{"level":"info","message":"Knowledge base loaded successfully","timestamp":"2025-08-26T08:32:05.265Z"}
+{"level":"info","message":"Ford Authorization Q&A System running on port 3000","timestamp":"2025-08-26T08:32:05.269Z"}
+{"ip":"::1","level":"info","message":"GET /","timestamp":"2025-08-26T08:32:13.914Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"}
+{"ip":"::1","level":"info","message":"GET /","timestamp":"2025-08-26T08:32:15.919Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Code/1.103.2 Chrome/138.0.7204.100 Electron/37.2.3 Safari/537.36"}
+{"level":"info","message":"Knowledge base loaded successfully","timestamp":"2025-08-26T08:44:43.779Z"}
+{"level":"info","message":"Ford Authorization Q&A System running on port 3000","timestamp":"2025-08-26T08:44:43.786Z"}
+{"ip":"::1","level":"info","message":"GET /","timestamp":"2025-08-26T08:44:52.231Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"}
+{"body":{"context":"","question":"第二授权过程中显示有另外的auth正在进行中，可能原因是什么？"},"ip":"::1","level":"info","message":"POST /ask","timestamp":"2025-08-26T08:45:00.576Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"}
+{"level":"info","message":"Question answered: 第二授权过程中显示有另外的auth正在进行中，可能原因是什么？","timestamp":"2025-08-26T08:45:00.612Z"}
+{"body":{"context":"","question":"TIMA是什么？"},"ip":"::1","level":"info","message":"POST /ask","timestamp":"2025-08-26T08:45:15.196Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"}
+{"level":"info","message":"Question answered: TIMA是什么？","timestamp":"2025-08-26T08:45:15.198Z"}
+{"body":{"context":"","question":"第二授权过程中显示有另外的auth正在进行中，可能原因是什么？"},"ip":"::1","level":"info","message":"POST /ask","timestamp":"2025-08-26T08:45:19.895Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"}
+{"level":"info","message":"Cache hit for question: 第二授权过程中显示有另外的auth正在进行中，可能原因是什么？","timestamp":"2025-08-26T08:45:19.895Z"}
+{"level":"info","message":"Knowledge base loaded successfully","timestamp":"2025-08-26T08:48:23.090Z"}
+{"level":"info","message":"Ford Authorization Q&A System running on port 3000","timestamp":"2025-08-26T08:48:23.094Z"}
+{"ip":"::1","level":"info","message":"GET /","timestamp":"2025-08-26T08:48:28.734Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"}
+{"level":"info","message":"Knowledge base loaded successfully","timestamp":"2025-08-26T08:51:48.373Z"}
+{"level":"info","message":"Ford Authorization Q&A System running on port 3000","timestamp":"2025-08-26T08:51:48.377Z"}
+{"ip":"::1","level":"info","message":"GET /","timestamp":"2025-08-26T08:51:57.183Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"}
+{"ip":"::1","level":"info","message":"GET /","timestamp":"2025-08-26T08:51:58.615Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"}
+{"ip":"::1","level":"info","message":"GET /","timestamp":"2025-08-26T08:51:59.567Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"}
+{"ip":"::1","level":"info","message":"GET /","timestamp":"2025-08-26T08:52:01.099Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"}
+{"ip":"::1","level":"info","message":"GET /","timestamp":"2025-08-26T08:52:05.782Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"}
+{"ip":"::1","level":"info","message":"GET /","timestamp":"2025-08-26T08:52:16.681Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Code/1.103.2 Chrome/138.0.7204.100 Electron/37.2.3 Safari/537.36"}
+{"ip":"::1","level":"info","message":"GET /","timestamp":"2025-08-26T08:52:20.251Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"}
+{"ip":"::1","level":"info","message":"GET /","timestamp":"2025-08-26T08:52:22.321Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"}
+{"level":"info","message":"Knowledge base loaded successfully","timestamp":"2025-08-26T08:55:25.681Z"}
+{"level":"info","message":"Ford Authorization Q&A System running on port 3000","timestamp":"2025-08-26T08:55:25.684Z"}
+{"ip":"::1","level":"info","message":"GET /","timestamp":"2025-08-26T08:55:33.773Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"}
+{"ip":"::1","level":"info","message":"GET /","timestamp":"2025-08-26T08:55:34.896Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"}
+{"ip":"::1","level":"info","message":"GET /","timestamp":"2025-08-26T08:55:36.292Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"}
+{"ip":"::1","level":"info","message":"GET /","timestamp":"2025-08-26T08:55:37.344Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"}
+{"level":"info","message":"Knowledge base loaded successfully","timestamp":"2025-08-26T08:57:49.863Z"}
+{"level":"info","message":"Ford Authorization Q&A System running on port 3000","timestamp":"2025-08-26T08:57:49.873Z"}
+{"ip":"::1","level":"info","message":"GET /","timestamp":"2025-08-26T08:57:55.906Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"}
+{"ip":"::1","level":"info","message":"GET /","timestamp":"2025-08-26T08:57:56.954Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"}
+{"ip":"::1","level":"info","message":"GET /","timestamp":"2025-08-26T08:57:58.140Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"}
+{"ip":"::1","level":"info","message":"GET /","timestamp":"2025-08-26T08:57:58.973Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"}
+{"ip":"::1","level":"info","message":"GET /","timestamp":"2025-08-26T08:57:59.836Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"}
+{"ip":"::1","level":"info","message":"GET /","timestamp":"2025-08-26T08:58:00.097Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"}
+{"ip":"::1","level":"info","message":"GET /","timestamp":"2025-08-26T08:58:00.901Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"}
+{"ip":"::1","level":"info","message":"GET /","timestamp":"2025-08-26T08:58:07.120Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"}
+{"ip":"::1","level":"info","message":"GET /","timestamp":"2025-08-26T08:58:29.915Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Code/1.103.2 Chrome/138.0.7204.100 Electron/37.2.3 Safari/537.36"}
+{"level":"info","message":"Knowledge base loaded successfully","timestamp":"2025-08-26T08:59:03.409Z"}
+{"level":"info","message":"Ford Authorization Q&A System running on port 3000","timestamp":"2025-08-26T08:59:03.413Z"}
+{"ip":"::1","level":"info","message":"GET /","timestamp":"2025-08-26T08:59:14.004Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"}
+{"ip":"::1","level":"info","message":"GET /","timestamp":"2025-08-26T08:59:15.904Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"}
+{"ip":"::1","level":"info","message":"GET /","timestamp":"2025-08-26T08:59:16.671Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"}
+{"body":{"context":"","question":"第二授权过程中显示有另外的auth正在进行中，可能原因是什么？"},"ip":"::1","level":"info","message":"POST /ask","timestamp":"2025-08-26T08:59:19.813Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"}
+{"level":"info","message":"Question answered: 第二授权过程中显示有另外的auth正在进行中，可能原因是什么？","timestamp":"2025-08-26T08:59:19.857Z"}
+{"level":"info","message":"Knowledge base loaded successfully","timestamp":"2025-08-26T09:00:40.318Z"}
+{"level":"info","message":"Ford Authorization Q&A System running on port 3000","timestamp":"2025-08-26T09:00:40.321Z"}
+{"ip":"::1","level":"info","message":"GET /","timestamp":"2025-08-26T09:00:44.330Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"}
+{"level":"info","message":"Knowledge base loaded successfully","timestamp":"2025-08-26T09:03:30.620Z"}
+{"level":"info","message":"Ford Authorization Q&A System running on port 3000","timestamp":"2025-08-26T09:03:30.623Z"}
+{"ip":"::1","level":"info","message":"GET /","timestamp":"2025-08-26T09:03:36.906Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"}
+{"body":{"context":"","question":"第二授权过程中显示有另外的auth正在进行中，可能原因是什么？"},"ip":"::1","level":"info","message":"POST /ask","timestamp":"2025-08-26T09:04:19.616Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"}
+{"level":"info","message":"Question answered: 第二授权过程中显示有另外的auth正在进行中，可能原因是什么？","timestamp":"2025-08-26T09:04:19.648Z"}
+{"body":{"context":"","question":"第二用户授权的完整流程是什么？"},"ip":"::1","level":"info","message":"POST /ask","timestamp":"2025-08-26T09:04:24.067Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"}
+{"level":"info","message":"Question answered: 第二用户授权的完整流程是什么？","timestamp":"2025-08-26T09:04:24.073Z"}
+{"body":{"context":"425","question":"第二用户授权的完整流程是什么？"},"ip":"::1","level":"info","message":"POST /ask","timestamp":"2025-08-26T09:04:43.269Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"}
+{"level":"info","message":"Cache hit for question: 第二用户授权的完整流程是什么？","timestamp":"2025-08-26T09:04:43.269Z"}
+{"body":{"context":"425","question":"第二授权过程中显示有另外的auth正在进行中，可能原因是什么？"},"ip":"::1","level":"info","message":"POST /ask","timestamp":"2025-08-26T09:04:51.557Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"}
+{"level":"info","message":"Cache hit for question: 第二授权过程中显示有另外的auth正在进行中，可能原因是什么？","timestamp":"2025-08-26T09:04:51.558Z"}
+{"body":{"context":"425","question":"第一用户授权流程详解？"},"ip":"::1","level":"info","message":"POST /ask","timestamp":"2025-08-26T09:04:56.958Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"}
+{"level":"info","message":"Question answered: 第一用户授权流程详解？","timestamp":"2025-08-26T09:04:56.963Z"}
+{"body":{"context":"425","question":"Authorization Monitor有哪些关键警报系统？"},"ip":"::1","level":"info","message":"POST /ask","timestamp":"2025-08-26T09:05:21.197Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"}
+{"level":"info","message":"Question answered: Authorization Monitor有哪些关键警报系统？","timestamp":"2025-08-26T09:05:21.212Z"}

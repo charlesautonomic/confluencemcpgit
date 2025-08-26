@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "confluence": {
+      "command": "node",
+      "args": ["/Users/cliang20/workspace/confluencemcp/build/index.js"],
+      "env": {
+        "CONFLUENCE_BASE_URL": "https://ford.atlassian.net",
+        "CONFLUENCE_USERNAME": "cliang20@ford.com",
+        "CONFLUENCE_API_TOKEN": "ATATT3xFfGF0VBTeO6TZpF6pPat2qA3rvVBg1WXNCai84G2tgglkGwA71NQqRsiaFCXkLX5boqcVohWwEcFqxMCTmrEdI7mSm9L5QHQGR-z5mAK5LsLk-amgpOup5y6vhiyeJh-HHwQT6ZN0EsqcS4ujHs11Xk4Eantb6cvhazeZhJR-AvNgS4U=A7049BC5",
+        "CONFLUENCE_CLOUD_INSTANCE": "true"
+      }
+    }
+  }
+}
